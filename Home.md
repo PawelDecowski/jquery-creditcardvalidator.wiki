@@ -1,5 +1,5 @@
-jQuery Credit Card Validator Wiki
+# jQuery Credit Card Validator Wiki
 
-Table of contents:
+## Table of contents:
 
 * [[Roadmap]]
