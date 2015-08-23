@@ -4,7 +4,7 @@
 
 [Changelog](https://github.com/PawelDecowski/jquery-creditcardvalidator/blob/v1.0.0/CHANGELOG.md).
 
-## 1.1 (release by end of March 2015)
+## 1.1 (release by end of September 2015)
 
 * Support non-american JCB IINs
 * Detection for Dankort and Visa Dankort
