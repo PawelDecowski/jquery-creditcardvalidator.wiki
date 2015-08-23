@@ -60,8 +60,6 @@ class Range
           trie.push +range
       else
         throw "Invalid range '#{r}'"
-        
-    console.log trie.trie
     
     new Range trie
   
