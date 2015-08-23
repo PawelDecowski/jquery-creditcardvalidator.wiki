@@ -9,4 +9,4 @@
 * Support non-american JCB IINs
 * Detection for Dankort and Visa Dankort
 * Allowing Visa cards with length = 13
-* Engine change: use `Trie` for matching number prefixes
+* Engine change: use [Trie] for matching number prefixes
