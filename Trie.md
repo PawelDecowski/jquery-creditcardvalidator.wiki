@@ -8,11 +8,15 @@ Clarity of prefix declarations, ease of updates.
 
 Take discover regex:
 
-```/^(6011|622(12[6-9]|1[3-9][0-9]|[2-8][0-9]{2}|9[0-1][0-9]|92[0-5]|64[4-9])|65)/```
+```
+/^(6011|622(12[6-9]|1[3-9][0-9]|[2-8][0-9]{2}|9[0-1][0-9]|92[0-5]|64[4-9])|65)/
+```
 
-Using a trie and a helper range class, it can be represented more clearly:
+Using a trie and a helper `Range` class, it can be represented more clearly:
 
-```6011, 622126-622925, 644-649, 65```
+```
+6011, 622126-622925, 644-649, 65
+```
 
 ## Considerations
 
