@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Trie
 
 Clarity of prefix declarations, ease of updates.
 
-Take discover regex:
+Take Discover regex:
 
 ```
 /^(6011|622(12[6-9]|1[3-9][0-9]|[2-8][0-9]{2}|9[0-1][0-9]|92[0-5]|64[4-9])|65)/
