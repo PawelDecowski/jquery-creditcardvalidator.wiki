@@ -4,14 +4,14 @@
 
 [Changelog](https://github.com/PawelDecowski/jquery-creditcardvalidator/blob/v1.0.0/CHANGELOG.md).
 
-## 1.1 (release by end of November 2015)
+## 1.1 (released)
 
 * <del>Support non-american JCB IINs</del> ([delayed](https://github.com/PawelDecowski/jquery-creditcardvalidator/issues/37#issuecomment-157864979))
 * Detection for Dankort and Visa Dankort
 * Allowing Visa cards with length = 13
 * Engine change: use [[Trie]] for matching number prefixes
 
-## 1.2
+## 1.2 (release by end of Match ‘18)
 
 TBC
 
