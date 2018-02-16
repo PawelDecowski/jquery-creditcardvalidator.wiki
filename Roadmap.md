@@ -11,7 +11,7 @@
 * Allowing Visa cards with length = 13
 * Engine change: use [[Trie]] for matching number prefixes
 
-## 1.2 (release by end of Match ‘18)
+## 1.2 (release by end of March ‘18)
 
 TBC
 
